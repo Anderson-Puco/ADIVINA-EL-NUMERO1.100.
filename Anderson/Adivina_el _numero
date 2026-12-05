@@ -29,5 +29,9 @@ while True:
 
         else:
             print("El numero secreto es MENOR, intenta de nuevo.")
-
             
+    except ValueError:
+            
+            print("Error: Ingresa solamente numeros enteros.")
+
+print("FIN DEL JUEGO")
